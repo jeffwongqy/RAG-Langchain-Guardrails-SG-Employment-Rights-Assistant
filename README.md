@@ -1,1 +1,1 @@
-# RAG Langchain Singapore Employment Rights Assistant
+# RAG Langchain with Guardrails for Singapore Employment Rights Assistant
