@@ -1,1 +1,1 @@
-# CAG Singapore Household Utilities Assistant
+# RAG Langchain Singapore Employment Rights Assistant
